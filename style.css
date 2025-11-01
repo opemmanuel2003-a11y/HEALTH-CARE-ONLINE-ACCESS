@@ -1,0 +1,43 @@
+*{
+	margin: 0;
+	font-family: "Elephant";
+	box-sizing: none;
+	border-radius: 5px;
+	text-align: center;
+	background-color:lightgray;
+	padding: 0;
+	color:none;
+
+}
+.logo img{
+	width: 200px;
+	height: 200px;
+	border: green;
+}
+.banner video{
+	width: 70%;
+	height: 70%;
+	object-fit: cover;
+	visibility: visible;
+}
+h1{
+	color:darkgreen;
+}
+p{
+	font-family:baskerville old face ;
+	font-size: 25px;
+}
+h2{
+	padding: 5px;
+	border-radius: 5px;
+	font-size: 25px;
+	color: green;
+}
+.btn button{
+	padding: 10px 10px;
+	background: rgb(12, 209, 15);
+	color: rgb(229, 236, 226);
+	border-radius: 50px;
+	border: none;
+}
+
